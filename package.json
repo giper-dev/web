@@ -1,6 +1,6 @@
 {
   "name": "giper_web_bar",
-  "version": "0.0.20261225142849",
+  "version": "0.0.20261226135555",
   "exports": {
     "node": {
       "import": "./node.mjs",
